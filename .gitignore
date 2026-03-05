@@ -1,0 +1,13 @@
+# Virtual environments (do not upload)
+venv/
+**/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Django DB (optional)
+db.sqlite3
+
+# VS Code settings (optional)
+.vscode/
